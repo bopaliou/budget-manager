@@ -1,0 +1,11 @@
+#Flask gitignore
+__pycache__/
+instance/
+.venv/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
